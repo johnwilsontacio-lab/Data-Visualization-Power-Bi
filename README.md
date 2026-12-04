@@ -52,7 +52,3 @@ Power BI Desktop and DAX.
 John Wilson Tacio
 [LinkedIn](https://www.linkedin.com/in/john-wilson-tacio-a12b593a3/)
 
-## Author
-
-John Wilson Tacio
-[LinkedIn](https://www.linkedin.com/in/john-wilson-tacio-a12b593a3/)
