@@ -45,7 +45,7 @@ Flags a branch when its ROI stays under 5% for 2 months in a row. Right now only
 
 ## Made with
 
-Power BI Desktop and DAX. [add anything else you used]
+Power BI Desktop and DAX. 
 
 ## Author
 
